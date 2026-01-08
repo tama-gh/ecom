@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shennel Beauty Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1><span> SHENNEL</span> Beauty Shop</h1>
+    <nav>
+        <a href="#products">Products</a>
+        <a href="#cart">Cart</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>All Your Beauty Essentials in One Place</h2>
+    <p>Glow confidently, every day </p>
+</section>
+
+<section id="products" class="products">
+    <h2>Our Products</h2>
+
+    <div class="product-grid">
+
+        <!-- Product Card Template -->
+        <div class="product">
+            <img src="images/moisturizer.jpg" alt="Moisturizer">
+            <h3>Moisturizer</h3>
+            <p>$10</p>
+            <button onclick="addToCart('Moisturizer', 10)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="images/primer.jpg" alt="Primer">
+            <h3>Primer</h3>
+            <p>$12</p>
+            <button onclick="addToCart('Primer', 12)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="images/foundation.jpg" alt="Foundation">
+            <h3>Foundation</h3>
+            <p>$20</p>
+            <button onclick="addToCart('Foundation', 20)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="images/concealer.jpg" alt="Concealer">
+            <h3>Concealer</h3>
+            <p>$15</p>
+            <button onclick="addToCart('Concealer', 15)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="images/pressed-powder.jpg" alt="Press Powder">
+            <h3>Press Powder</h3>
+            <p>$14</p>
+            <button onclick="addToCart('Press Powder', 14)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="images/setting-powder.jpg" alt="Setting Powder">
+            <h3>Setting Powder</h3>
+            <p>$13</p>
+            <button onclick="addToCart('Setting Powder', 13)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="images/eyeliner.jpg" alt="Eyeliner">
+            <h3>Eyeliner</h3>
+            <p>$8</p>
+            <button onclick="addToCart('Eyeliner', 8)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="images/blush.jpg" alt="Blush">
+            <h3>Blush</h3>
+            <p>$11</p>
+            <button onclick="addToCart('Blush', 11)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="images/lip-liner.jpg" alt="Lip Liner">
+            <h3>Lip Liner</h3>
+            <p>$7</p>
+            <button onclick="addToCart('Lip Liner', 7)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="images/lip-gloss.jpg" alt="Lip Gloss">
+            <h3>Lip Gloss</h3>
+            <p>$9</p>
+            <button onclick="addToCart('Lip Gloss', 9)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="images/beauty-sponge.jpg" alt="Beauty Sponge">
+            <h3>Beauty Sponge</h3>
+            <p>$6</p>
+            <button onclick="addToCart('Beauty Sponge', 6)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="images/lipstick.jpg" alt="Lipstick">
+            <h3>Lipstick</h3>
+            <p>$12</p>
+            <button onclick="addToCart('Lipstick', 12)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="images/bronzer.jpg" alt="Bronzer">
+            <h3>Bronzer</h3>
+            <p>$16</p>
+            <button onclick="addToCart('Bronzer', 16)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="images/highlighter.jpg" alt="Highlighter">
+            <h3>Highlighter</h3>
+            <p>$14</p>
+            <button onclick="addToCart('Highlighter', 14)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="images/mascara.jpg" alt="Mascara">
+            <h3>Mascara</h3>
+            <p>$10</p>
+            <button onclick="addToCart('Mascara', 10)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="images/eyeshadow.jpg" alt="Eyeshadow Palette">
+            <h3>Eyeshadow Palette</h3>
+            <p>$22</p>
+            <button onclick="addToCart('Eyeshadow Palette', 22)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="images/contour.jpg" alt="Contour Palette">
+            <h3>Contour Palette</h3>
+            <p>$18</p>
+            <button onclick="addToCart('Contour Palette', 18)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="images/setting-spray.jpg" alt="Setting Spray">
+            <h3>Setting Spray</h3>
+            <p>$13</p>
+            <button onclick="addToCart('Setting Spray', 13)">Add to Cart</button>
+        </div>
+        <div class="product">
+           <img src="images/brow-gel.jpg" alt="Brow Gel">
+           <h3>Brow Gel</h3>
+           <p>$8</p>
+           <button onclick="addToCart('Brow Gel', 8)">Add to Cart</button>
+        </div>
+        
+
+    </div>
+</section>
+
+<section id="cart" class="cart">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <p class="total">Total: $<span id="total-price">0</span></p>
+    <button class="checkout-btn" onclick="openCheckout()">Proceed to Checkout</button>
+    <button class="clear-cart-btn" onclick="clearCart()">Clear Cart</button>
+
+</section>
+
+<section id="checkout" class="checkout hidden">
+    <h2>Checkout</h2>
+    <form id="checkout-form">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="text" placeholder="Shipping Address" required>
+        <input type="text" placeholder="Card Number" required>
+        <button type="submit">Place Order</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 <span>SHENNEL</span> Beauty Store</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
